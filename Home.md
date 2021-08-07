@@ -1,1 +1,1 @@
-[RetroArch83](https://www.microsoft.com/store/apps/9P98QTXVNGX5)
+[RetroArch83](https://www.microsoft.com/store/r/9P98QTXVNGX5)
